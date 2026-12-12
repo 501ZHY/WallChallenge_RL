@@ -1,0 +1,521 @@
+{
+  "meta": {
+    "agent": "deepseek_child_untrained",
+    "character": "deepseek_child",
+    "character_height_m": 1.15,
+    "act_name": "act2_deepseek_splash",
+    "beat_count": 1,
+    "fps_60_frame_count": 30,
+    "ue5_scale_note": "Multiply meters by 100.0 for UE5 Control Rig centimeters. Use `frames_60fps` for smooth playback."
+  },
+  "beats": [
+    {
+      "wall_id": "act1_wall1_crouch",
+      "passed": false,
+      "event": "RAGDOLL_SPLASH",
+      "reward": -15.8157,
+      "collision_ratio": 0.2985,
+      "silhouette_iou": 0.0897,
+      "action": [
+        2,
+        2,
+        1,
+        1,
+        2,
+        2
+      ],
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    }
+  ],
+  "frames_60fps": [
+    {
+      "t": 0.0,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    },
+    {
+      "t": 0.0167,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    },
+    {
+      "t": 0.0333,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    },
+    {
+      "t": 0.05,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    },
+    {
+      "t": 0.0667,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    },
+    {
+      "t": 0.0833,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    },
+    {
+      "t": 0.1,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    },
+    {
+      "t": 0.1167,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    },
+    {
+      "t": 0.1333,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    },
+    {
+      "t": 0.15,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    },
+    {
+      "t": 0.1667,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    },
+    {
+      "t": 0.1833,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    },
+    {
+      "t": 0.2,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    },
+    {
+      "t": 0.2167,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    },
+    {
+      "t": 0.2333,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    },
+    {
+      "t": 0.25,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    },
+    {
+      "t": 0.2667,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    },
+    {
+      "t": 0.2833,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    },
+    {
+      "t": 0.3,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    },
+    {
+      "t": 0.3167,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    },
+    {
+      "t": 0.3333,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    },
+    {
+      "t": 0.35,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    },
+    {
+      "t": 0.3667,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    },
+    {
+      "t": 0.3833,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    },
+    {
+      "t": 0.4,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    },
+    {
+      "t": 0.4167,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    },
+    {
+      "t": 0.4333,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    },
+    {
+      "t": 0.45,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    },
+    {
+      "t": 0.4667,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    },
+    {
+      "t": 0.4833,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "RAGDOLL_SPLASH",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": 0.0,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 62.0,
+        "right_elbow_deg": 20.0
+      }
+    }
+  ]
+}

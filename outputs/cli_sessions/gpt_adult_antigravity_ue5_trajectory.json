@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "agent": "gpt_adult_antigravity",
+    "character": "gpt_adult",
+    "character_height_m": 1.68,
+    "act_name": "cli_wall_run",
+    "frame_count": 2,
+    "ue5_scale_note": "Multiply meters by 100.0 for UE5 Control Rig centimeters."
+  },
+  "frames": [
+    {
+      "wall_index": 1,
+      "wall_id": "act1_wall1_crouch",
+      "wall_title": "第1堵墙：简单低矮横梁（深蹲即可过）",
+      "thought": "Wall 1 is a low crouch beam -> deep crouch!",
+      "passed": true,
+      "event": "PASS_WALL",
+      "reward": 18.1236,
+      "collision_ratio": 0.0,
+      "silhouette_iou": 0.1624,
+      "action": [
+        2,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "wall_index": 2,
+      "wall_id": "act1_wall2_complex_pose",
+      "wall_title": "第2堵墙：不对称招牌复杂Pose（右移+微屈+左倾+左高举右平举）",
+      "thought": "Wall 2 complex pose -> shift right, slight knee bend, lean left, left high right out!",
+      "passed": true,
+      "event": "PASS_WALL",
+      "reward": 21.3915,
+      "collision_ratio": 0.0,
+      "silhouette_iou": 0.4892,
+      "action": [
+        3,
+        1,
+        0,
+        1,
+        2,
+        1
+      ],
+      "control_rig": {
+        "pelvis_x_m": 0.48,
+        "pelvis_z_offset_m": -0.18,
+        "spine_roll_deg": -26.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 0.0,
+        "right_elbow_deg": 10.0
+      }
+    }
+  ]
+}

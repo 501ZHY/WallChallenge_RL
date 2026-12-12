@@ -1,0 +1,1027 @@
+{
+  "meta": {
+    "agent": "gpt_adult",
+    "character": "gpt_adult",
+    "character_height_m": 1.68,
+    "act_name": "act1_gpt_clear_two_walls",
+    "beat_count": 2,
+    "fps_60_frame_count": 60,
+    "ue5_scale_note": "Multiply meters by 100.0 for UE5 Control Rig centimeters. Use `frames_60fps` for smooth playback."
+  },
+  "beats": [
+    {
+      "wall_id": "act1_wall1_crouch",
+      "passed": true,
+      "event": "PASS_WALL",
+      "reward": 18.1236,
+      "collision_ratio": 0.0,
+      "silhouette_iou": 0.1624,
+      "action": [
+        2,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "wall_id": "act1_wall2_complex_pose",
+      "passed": true,
+      "event": "PASS_WALL",
+      "reward": 21.3915,
+      "collision_ratio": 0.0,
+      "silhouette_iou": 0.4892,
+      "action": [
+        3,
+        1,
+        0,
+        1,
+        2,
+        1
+      ],
+      "control_rig": {
+        "pelvis_x_m": 0.48,
+        "pelvis_z_offset_m": -0.18,
+        "spine_roll_deg": -26.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 0.0,
+        "right_elbow_deg": 10.0
+      }
+    }
+  ],
+  "frames_60fps": [
+    {
+      "t": 0.0,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.0167,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.0333,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.05,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.0667,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.0833,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.1,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.1167,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.1333,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.15,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.1667,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.1833,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.2,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.2167,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.2333,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.25,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.2667,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.2833,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.3,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.3167,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.3333,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.35,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.3667,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.3833,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.4,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.4167,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.4333,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.45,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.4667,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.4833,
+      "beat_index": 0,
+      "phase": "act1_wall1_crouch",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0,
+        "pelvis_z_offset_m": -0.42,
+        "spine_roll_deg": 0.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -70.0,
+        "left_elbow_deg": 15.0,
+        "right_arm_deg": -70.0,
+        "right_elbow_deg": 15.0
+      }
+    },
+    {
+      "t": 0.5,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.003,
+        "pelvis_z_offset_m": -0.4185,
+        "spine_roll_deg": -0.162,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -69.1774,
+        "left_elbow_deg": 15.0312,
+        "right_arm_deg": -69.5638,
+        "right_elbow_deg": 14.9688
+      }
+    },
+    {
+      "t": 0.5167,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0116,
+        "pelvis_z_offset_m": -0.4142,
+        "spine_roll_deg": -0.6274,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -66.8145,
+        "left_elbow_deg": 15.1207,
+        "right_arm_deg": -68.3107,
+        "right_elbow_deg": 14.8793
+      }
+    },
+    {
+      "t": 0.5333,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0252,
+        "pelvis_z_offset_m": -0.4074,
+        "spine_roll_deg": -1.3653,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -63.0684,
+        "left_elbow_deg": 15.2626,
+        "right_arm_deg": -66.3242,
+        "right_elbow_deg": 14.7374
+      }
+    },
+    {
+      "t": 0.55,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0433,
+        "pelvis_z_offset_m": -0.3984,
+        "spine_roll_deg": -2.3447,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -58.0963,
+        "left_elbow_deg": 15.4509,
+        "right_arm_deg": -63.6874,
+        "right_elbow_deg": 14.5491
+      }
+    },
+    {
+      "t": 0.5667,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0653,
+        "pelvis_z_offset_m": -0.3874,
+        "spine_roll_deg": -3.5345,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -52.0554,
+        "left_elbow_deg": 15.6797,
+        "right_arm_deg": -60.4839,
+        "right_elbow_deg": 14.3203
+      }
+    },
+    {
+      "t": 0.5833,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.0905,
+        "pelvis_z_offset_m": -0.3747,
+        "spine_roll_deg": -4.904,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -45.1029,
+        "left_elbow_deg": 15.9431,
+        "right_arm_deg": -56.797,
+        "right_elbow_deg": 14.0569
+      }
+    },
+    {
+      "t": 0.6,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.1186,
+        "pelvis_z_offset_m": -0.3607,
+        "spine_roll_deg": -6.422,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -37.3959,
+        "left_elbow_deg": 16.235,
+        "right_arm_deg": -52.7099,
+        "right_elbow_deg": 13.765
+      }
+    },
+    {
+      "t": 0.6167,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.1488,
+        "pelvis_z_offset_m": -0.3456,
+        "spine_roll_deg": -8.0577,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -29.0916,
+        "left_elbow_deg": 16.5496,
+        "right_arm_deg": -48.3062,
+        "right_elbow_deg": 13.4504
+      }
+    },
+    {
+      "t": 0.6333,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.1806,
+        "pelvis_z_offset_m": -0.3297,
+        "spine_roll_deg": -9.7801,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -20.3472,
+        "left_elbow_deg": 16.8808,
+        "right_arm_deg": -43.669,
+        "right_elbow_deg": 13.1192
+      }
+    },
+    {
+      "t": 0.65,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.2134,
+        "pelvis_z_offset_m": -0.3133,
+        "spine_roll_deg": -11.5582,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -11.3199,
+        "left_elbow_deg": 17.2227,
+        "right_arm_deg": -38.8818,
+        "right_elbow_deg": 12.7773
+      }
+    },
+    {
+      "t": 0.6667,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.2467,
+        "pelvis_z_offset_m": -0.2967,
+        "spine_roll_deg": -13.3611,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": -2.1669,
+        "left_elbow_deg": 17.5694,
+        "right_arm_deg": -34.0279,
+        "right_elbow_deg": 12.4306
+      }
+    },
+    {
+      "t": 0.6833,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.2798,
+        "pelvis_z_offset_m": -0.2801,
+        "spine_roll_deg": -15.1578,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 6.9547,
+        "left_elbow_deg": 17.915,
+        "right_arm_deg": -29.1907,
+        "right_elbow_deg": 12.085
+      }
+    },
+    {
+      "t": 0.7,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.3123,
+        "pelvis_z_offset_m": -0.2638,
+        "spine_roll_deg": -16.9173,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 15.8877,
+        "left_elbow_deg": 18.2533,
+        "right_arm_deg": -24.4535,
+        "right_elbow_deg": 11.7467
+      }
+    },
+    {
+      "t": 0.7167,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.3435,
+        "pelvis_z_offset_m": -0.2482,
+        "spine_roll_deg": -18.6087,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 24.4749,
+        "left_elbow_deg": 18.5786,
+        "right_arm_deg": -19.8997,
+        "right_elbow_deg": 11.4214
+      }
+    },
+    {
+      "t": 0.7333,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.3729,
+        "pelvis_z_offset_m": -0.2335,
+        "spine_roll_deg": -20.201,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 32.5592,
+        "left_elbow_deg": 18.8848,
+        "right_arm_deg": -15.6126,
+        "right_elbow_deg": 11.1152
+      }
+    },
+    {
+      "t": 0.75,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.3999,
+        "pelvis_z_offset_m": -0.22,
+        "spine_roll_deg": -21.6634,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 39.9832,
+        "left_elbow_deg": 19.166,
+        "right_arm_deg": -11.6756,
+        "right_elbow_deg": 10.834
+      }
+    },
+    {
+      "t": 0.7667,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.424,
+        "pelvis_z_offset_m": -0.208,
+        "spine_roll_deg": -22.9647,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 46.59,
+        "left_elbow_deg": 19.4163,
+        "right_arm_deg": -8.172,
+        "right_elbow_deg": 10.5837
+      }
+    },
+    {
+      "t": 0.7833,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.4444,
+        "pelvis_z_offset_m": -0.1978,
+        "spine_roll_deg": -24.0741,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 52.2222,
+        "left_elbow_deg": 19.6296,
+        "right_arm_deg": -5.1852,
+        "right_elbow_deg": 10.3704
+      }
+    },
+    {
+      "t": 0.8,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.4608,
+        "pelvis_z_offset_m": -0.1896,
+        "spine_roll_deg": -24.9605,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 56.7228,
+        "left_elbow_deg": 19.8001,
+        "right_arm_deg": -2.7985,
+        "right_elbow_deg": 10.1999
+      }
+    },
+    {
+      "t": 0.8167,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.4725,
+        "pelvis_z_offset_m": -0.1838,
+        "spine_roll_deg": -25.5932,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 59.9345,
+        "left_elbow_deg": 19.9218,
+        "right_arm_deg": -1.0954,
+        "right_elbow_deg": 10.0782
+      }
+    },
+    {
+      "t": 0.8333,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.4789,
+        "pelvis_z_offset_m": -0.1805,
+        "spine_roll_deg": -25.9409,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 61.7001,
+        "left_elbow_deg": 19.9886,
+        "right_arm_deg": -0.159,
+        "right_elbow_deg": 10.0114
+      }
+    },
+    {
+      "t": 0.85,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.48,
+        "pelvis_z_offset_m": -0.18,
+        "spine_roll_deg": -26.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 0.0,
+        "right_elbow_deg": 10.0
+      }
+    },
+    {
+      "t": 0.8667,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.48,
+        "pelvis_z_offset_m": -0.18,
+        "spine_roll_deg": -26.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 0.0,
+        "right_elbow_deg": 10.0
+      }
+    },
+    {
+      "t": 0.8833,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.48,
+        "pelvis_z_offset_m": -0.18,
+        "spine_roll_deg": -26.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 0.0,
+        "right_elbow_deg": 10.0
+      }
+    },
+    {
+      "t": 0.9,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.48,
+        "pelvis_z_offset_m": -0.18,
+        "spine_roll_deg": -26.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 0.0,
+        "right_elbow_deg": 10.0
+      }
+    },
+    {
+      "t": 0.9167,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.48,
+        "pelvis_z_offset_m": -0.18,
+        "spine_roll_deg": -26.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 0.0,
+        "right_elbow_deg": 10.0
+      }
+    },
+    {
+      "t": 0.9333,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.48,
+        "pelvis_z_offset_m": -0.18,
+        "spine_roll_deg": -26.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 0.0,
+        "right_elbow_deg": 10.0
+      }
+    },
+    {
+      "t": 0.95,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.48,
+        "pelvis_z_offset_m": -0.18,
+        "spine_roll_deg": -26.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 0.0,
+        "right_elbow_deg": 10.0
+      }
+    },
+    {
+      "t": 0.9667,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.48,
+        "pelvis_z_offset_m": -0.18,
+        "spine_roll_deg": -26.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 0.0,
+        "right_elbow_deg": 10.0
+      }
+    },
+    {
+      "t": 0.9833,
+      "beat_index": 1,
+      "phase": "act1_wall2_complex_pose",
+      "event": "PASS_WALL",
+      "control_rig": {
+        "pelvis_x_m": 0.48,
+        "pelvis_z_offset_m": -0.18,
+        "spine_roll_deg": -26.0,
+        "chest_yaw_deg": 0.0,
+        "left_arm_deg": 62.0,
+        "left_elbow_deg": 20.0,
+        "right_arm_deg": 0.0,
+        "right_elbow_deg": 10.0
+      }
+    }
+  ]
+}

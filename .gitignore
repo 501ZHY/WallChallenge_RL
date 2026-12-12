@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv*/
+Hunyuan3D-2/
+outputs/dry_run_*/
+outputs/wall_grpo*/
+outputs/whitemesh/*.glb
+outputs/whitemesh/*.obj
+.DS_Store

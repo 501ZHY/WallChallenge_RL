@@ -1,0 +1,10 @@
+{
+  "agent": "gpt_adult_antigravity",
+  "character": "gpt_adult",
+  "walls": [
+    "act1_wall1_crouch",
+    "act1_wall2_complex_pose"
+  ],
+  "cursor": 0,
+  "records": []
+}
